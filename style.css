@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body {
+    justify-content: center;
+    display: flex;
+    min-height: 100vh;
+    margin: 0;
+    align-items: center;
+    background-color: #9b78c4;
+}
+
+.caixa {
+    background-color: rgb(202, 146, 255);
+    padding: 2.5rem;
+    text-align: center;  
+    height: 300px;   
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    width: 320px;
+    border-radius: 30px;        
+}
+
+.caixa:hover {
+    transform: translateY(-5px);
+}
+
+h1 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    color: #888;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+#contador {
+    display: block;            
+    font-size: 5rem;         
+    font-weight: 700;
+    color: #764ba2;           
+    line-height: 1;
+}
+
+button {
+    background-color: #764ba2;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 50px;     
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(118, 75, 162, 0.4);
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #5b3785;
+    transform: scale(1.05);    
+    box-shadow: 0 8px 20px rgba(118, 75, 162, 0.6);
+}
+
+button:active {
+    transform: scale(0.95);  
+}
